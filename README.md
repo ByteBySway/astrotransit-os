@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="banner.svg" alt="AstroTransit OS Banner" width="100%" />
+  <img src="assets/banner.jpg" alt="AstroTransit OS Banner" width="100%" />
   <br/><br/>
   <h3>Others search the stars. We vet the worlds.</h3>
   <p><b>High-precision exoplanet transit vetting, analytical Mandel–Agol light-curve modeling, and real-time 3D Keplerian orbital dynamics.</b></p>
   <p>
-    <a href="https://astrotransit-os.vercel.app">► Live Demo</a> · 
+    <a href="https://astrotransit-os-seven.vercel.app">► Live Demo</a> · 
     <a href="https://github.com/ByteBySway/astrotransit-os/releases">Releases</a> · 
     <a href="#quickstart--local-installation">Quickstart</a> · 
     <a href="#mathematical--scientific-models">Astrophysics Formulations</a>
@@ -20,7 +20,7 @@
 [![License](https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Node](https://img.shields.io/badge/Node-20.x-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel&logoColor=white)](https://astrotransit-os.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel&logoColor=white)](https://astrotransit-os-seven.vercel.app)
 [![Topic](https://img.shields.io/badge/TOPIC-ASTRONOMY_%C2%B7_EXOPLANET__VETTING-0284c7?style=flat-square)](#)
 
 </div>
